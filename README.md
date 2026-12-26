@@ -1,5 +1,7 @@
 # Coil: a package manager for the Rattle programming language
 
+[![CI](https://github.com/eaguad1337/rattle-coil/actions/workflows/ci.yml/badge.svg)](https://github.com/eaguad1337/rattle-coil/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Coil** is a small **package manager and build tool for [Rattle](https://github.com/anthropics/rattle)**, the Rust-like, dependently-typed language from Anthropic. It fetches Rattle packages from git, pins them in a lockfile, and drives the Rattle compiler, in the spirit of Composer, Bun and Cargo.
 
 > [!WARNING]
@@ -178,6 +180,10 @@ No. Coil is independent and isn't affiliated with or endorsed by Anthropic. Ratt
 
 Created by **Eduardo Aguad** ([@eaguad](https://instagram.com/eaguad) on Instagram, [@eduaguad](https://tiktok.com/@eduaguad) on TikTok), Core Maintainer of the [Masonite](https://github.com/MasoniteFramework/masonite) Python web framework. GitHub: [@eaguad1337](https://github.com/eaguad1337).
 
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
-[MIT](LICENSE) © 2026 Eduardo Aguad
+[MIT](LICENSE) © 2026 Eduardo Aguad. Use it, change it and ship it, as long as the copyright notice stays.
