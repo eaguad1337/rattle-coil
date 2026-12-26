@@ -1,0 +1,17 @@
+[package]
+name = "coil"
+version = "0.1.0"
+edition = "2021"
+description = "A package manager for the Rattle programming language"
+license = "MIT"
+authors = ["Eduardo Aguad"]
+repository = "https://github.com/eaguad1337/rattle-coil"
+keywords = ["rattle", "package-manager", "rattle-lang"]
+publish = false
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
